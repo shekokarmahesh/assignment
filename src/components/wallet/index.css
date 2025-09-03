@@ -1,0 +1,155 @@
+.wallet-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.wallet-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.wallet-header h2 {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.wallet-connect {
+  background: #f8f9fa;
+  border-radius: 15px;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.wallet-connect .text-primary {
+  color: #007bff !important;
+}
+
+.metamask-install {
+  margin-top: 20px;
+}
+
+.btn-warning {
+  background: linear-gradient(135deg, #f39c12 0%, #e74c3c 100%);
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-warning:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(243, 156, 18, 0.3);
+  color: white;
+}
+
+.btn-outline-secondary {
+  border: 2px solid #6c757d;
+  color: #6c757d;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #6c757d;
+  border-color: #6c757d;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.wallet-dashboard .card {
+  border: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+  border-radius: 10px;
+}
+
+.wallet-dashboard .card-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 10px 10px 0 0 !important;
+  border: none;
+}
+
+.wallet-dashboard .card-header h5 {
+  margin: 0;
+  font-weight: 500;
+}
+
+.balance-display {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.balance-amount {
+  font-size: 1.2em;
+  font-weight: 600;
+  color: #28a745;
+}
+
+.input-group .btn-outline-secondary {
+  border-color: #ced4da;
+}
+
+.input-group .btn-outline-secondary:hover {
+  background-color: #6c757d;
+  border-color: #6c757d;
+  color: white;
+}
+
+.alert-danger {
+  border-left: 4px solid #dc3545;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  transform: none;
+  box-shadow: none;
+}
+
+.form-control {
+  border-radius: 8px;
+  border: 1px solid #e0e6ed;
+  padding: 12px 15px;
+}
+
+.form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+.form-text {
+  color: #6c757d;
+  font-size: 0.875em;
+}
+
+@media (max-width: 768px) {
+  .wallet-container {
+    padding: 10px;
+  }
+  
+  .wallet-connect {
+    padding: 40px 15px;
+  }
+  
+  .balance-display {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+}

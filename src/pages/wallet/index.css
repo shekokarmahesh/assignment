@@ -1,0 +1,12 @@
+/* Wallet page specific styles */
+.wallet-page {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.wallet-page .main-content {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 70vh;
+  padding-top: 100px;
+  padding-bottom: 50px;
+}
